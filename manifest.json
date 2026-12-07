@@ -1,0 +1,18 @@
+{
+  "build": 19,
+  "version": "0.3.19",
+  "native": 3,
+  "zip": "www-19.zip",
+  "zipSha256": "9522c93180f0db231e78c408fb2aabea2c453168d15ad04f19e2a6c5a7106e47",
+  "zipSize": 263573,
+  "apk": "caiu.apk",
+  "apkSha256": "f8bf55f92b96867cedf86cad89f8d43db4a8c9699db6b2e2577f5b189728eda3",
+  "apkSize": 4616079,
+  "notes": {
+    "zh": "新增 Plus 版：月度/季度报表、导出。普通版可在「账本 → 报表」申请升级。",
+    "pt": "Novo Caiu Plus: relatórios mensais e trimestrais e exportação. Na versão básica, peça o upgrade em Caixa → Relatório.",
+    "en": "New Caiu Plus: monthly/quarterly reports and export. Basic users can request the upgrade under Ledger → Report."
+  },
+  "date": "2026-12-07T03:40:19.907Z",
+  "sig": "d3v9OaoQzF0vOsylwblg31kIMFgiT4e98jczCDZwok9tE2zK/m2rO1lU3ALdu3MQGUNrlH7WzLu8tOj3aJkClw=="
+}
