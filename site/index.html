@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>狼人杀法官台：线下狼人杀主持工具</title>
+<meta name="description" content="线下狼人杀的法官工具：发身份、叫夜、结算、警长竞选、投票公示。安卓安装包与网页版，免费使用，不需要联网。">
+<meta name="theme-color" content="#0D0C28">
+<link rel="icon" href="/icon-180.png"><link rel="apple-touch-icon" href="/icon-180.png">
+<meta property="og:title" content="狼人杀法官台"><meta property="og:description" content="线下狼人杀的法官工具，一部手机主持整局。"><meta property="og:image" content="https://langren.yjtllj.com/icon-512.png">
+<style>
+:root{--ink:#F3EFFF;--dim:#BDB8E2;--gold:#F2C96B;--panel:#1F1C48;--line:#4A4587;--hill1:#1D1846;--hill2:#110E2C;--glow:#FFD98A;
+--serif:"Songti SC","Noto Serif SC","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+*{box-sizing:border-box}html{background:#110E2C}
+body{margin:0;color:var(--ink);font:16px/1.7 "PingFang SC","HarmonyOS Sans SC","MiSans","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#0D0C28,#2A2259 58%,#5A3A7E)}
+#scene{position:absolute;inset:0}#scene svg{position:absolute;left:0;bottom:-1px;width:100%;height:36%}
+#scene .stars{top:0;bottom:auto;height:62%;opacity:.6}#scene .h1c{fill:var(--hill1)}#scene .h2c{fill:var(--hill2)}#scene .win{fill:var(--glow)}
+.hero .wrap{position:relative;display:grid;gap:34px;padding-top:44px;padding-bottom:64px;justify-items:center;text-align:center}
+.logo{width:112px;height:112px;border-radius:26px;display:block;margin:0 auto 18px}
+h1{font-family:var(--serif);font-size:clamp(38px,10vw,60px);line-height:1.15;margin:0 0 12px}
+.lead{font-size:18px;color:var(--ink);margin:0 auto 26px;max-width:22em}
+.cta{display:grid;gap:12px;width:min(100%,340px);margin:0 auto}
+.btn{display:flex;align-items:center;justify-content:center;min-height:62px;font-size:19px;font-weight:700;text-decoration:none;color:#F6EEFF;text-shadow:0 1px 2px rgba(0,0,0,.65);border:solid transparent;border-width:0 44px;border-image:url(/btn_blue.webp) 0 91 fill/0 44px stretch}
+.btn.main{color:#33200A;text-shadow:0 1px 0 rgba(255,240,200,.55);border-image-source:url(/btn_gold.webp)}
+.btn:active{transform:translateY(1px)}
+.meta{font-size:14px;color:var(--ink);margin:14px 0 0}
+.phones{display:flex;justify-content:center;gap:16px}
+.phones img{width:min(43vw,250px);height:auto;border-radius:22px;border:5px solid #0A0920;display:block}
+.phones img+img{margin-top:34px}
+section{padding:52px 0 8px}
+h2{font-family:var(--serif);font-size:28px;margin:0 0 16px}
+dl{margin:0;display:grid;gap:0}
+dl div{padding:15px 0;border-top:1px solid var(--line)}
+dt{font-weight:700;font-size:18px;color:var(--gold)}dd{margin:2px 0 0;color:var(--ink)}
+.free{display:grid;gap:26px;align-items:center}.free img{width:min(70vw,270px);height:auto;border-radius:22px;border:5px solid #0A0920;margin:0 auto;display:block}
+.free p{margin:0 0 12px;max-width:34em}
+ol{margin:0;padding-left:1.3em}li{margin-bottom:8px}li::marker{color:var(--gold);font-weight:700}
+.two{display:grid;gap:34px}
+h3{font-size:19px;margin:0 0 8px}
+footer{padding:44px 0 40px;color:var(--dim);font-size:14px}
+.wx{display:none;position:fixed;inset:0;z-index:9;background:rgba(7,6,24,.88);padding:26px;text-align:right;font-size:19px;font-weight:700;line-height:1.7}
+.wx.on{display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1fr auto;align-items:center;text-align:left;padding-top:64px;padding-bottom:96px}.logo{margin-left:0}.lead,.cta{margin-left:0}
+dl{grid-template-columns:1fr 1fr;column-gap:48px}.free{grid-template-columns:1fr auto}.two{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="hero"><div id="scene" aria-hidden="true"><svg class="stars" viewBox="0 0 400 300" preserveAspectRatio="xMidYMin slice" fill="#E9E3FF"><circle cx="165" cy="77" r="1.4"/><circle cx="333" cy="24" r="0.6"/><circle cx="274" cy="48" r="1.0"/><circle cx="298" cy="29" r="0.8"/><circle cx="19" cy="44" r="1.4"/><circle cx="214" cy="35" r="0.8"/><circle cx="46" cy="282" r="1.4"/><circle cx="30" cy="289" r="0.6"/><circle cx="114" cy="298" r="0.6"/><circle cx="295" cy="299" r="1.4"/><circle cx="25" cy="113" r="0.6"/><circle cx="285" cy="68" r="1.0"/><circle cx="214" cy="73" r="0.6"/><circle cx="292" cy="157" r="0.8"/><circle cx="52" cy="297" r="0.8"/><circle cx="190" cy="49" r="0.6"/><circle cx="288" cy="30" r="0.8"/><circle cx="254" cy="272" r="1.4"/><circle cx="397" cy="160" r="1.4"/><circle cx="299" cy="232" r="1.0"/><circle cx="153" cy="127" r="0.8"/><circle cx="357" cy="124" r="0.6"/><circle cx="294" cy="153" r="1.4"/><circle cx="175" cy="229" r="1.0"/><circle cx="311" cy="37" r="0.6"/><circle cx="262" cy="214" r="0.8"/><circle cx="387" cy="175" r="0.8"/><circle cx="250" cy="215" r="0.6"/><circle cx="342" cy="39" r="1.0"/><circle cx="174" cy="179" r="1.4"/><circle cx="296" cy="233" r="0.6"/><circle cx="47" cy="138" r="1.4"/><circle cx="356" cy="33" r="0.6"/><circle cx="374" cy="158" r="1.4"/><circle cx="145" cy="197" r="1.0"/><circle cx="11" cy="236" r="1.0"/><circle cx="86" cy="59" r="1.4"/><circle cx="30" cy="111" r="1.0"/><circle cx="66" cy="126" r="1.4"/><circle cx="200" cy="254" r="0.6"/><circle cx="85" cy="229" r="1.4"/><circle cx="281" cy="142" r="0.8"/><circle cx="220" cy="281" r="1.0"/><circle cx="361" cy="212" r="1.0"/><circle cx="349" cy="194" r="0.8"/><circle cx="77" cy="42" r="0.8"/></svg>
+<svg viewBox="0 0 400 200" preserveAspectRatio="none"><path class="h1c" d="M0 96 Q60 40 128 78 T262 66 T400 88 V200 H0Z"/><path class="h2c" d="M40 128 v-18 l13 -14 l13 14 v18 z"/><rect class="win" x="51" y="114" width="4" height="5"/><path class="h2c" d="M74 132 v-14 l11 -12 l11 12 v14 z"/><rect class="win" x="83" y="122" width="4" height="5"/><path class="h2c" d="M286 128 v-20 l15 -16 l15 16 v20 z"/><rect class="win" x="299" y="112" width="4" height="5"/><path class="h2c" d="M326 132 v-15 l11 -12 l11 12 v15 z"/><rect class="win" x="335" y="121" width="4" height="5"/><path class="h2c" d="M0 128 Q100 108 200 128 T400 124 V200 H0Z"/><path class="h2c" d="M4 132 l9 -46 l9 46 z"/><path class="h2c" d="M18 132 l9 -34 l9 34 z"/><path class="h2c" d="M118 132 l9 -38 l9 38 z"/><path class="h2c" d="M136 132 l9 -52 l9 52 z"/><path class="h2c" d="M154 132 l9 -36 l9 36 z"/><path class="h2c" d="M232 132 l9 -34 l9 34 z"/><path class="h2c" d="M248 132 l9 -48 l9 48 z"/><path class="h2c" d="M362 132 l9 -50 l9 50 z"/><path class="h2c" d="M380 132 l9 -38 l9 38 z"/></svg></div>
+<div class="wrap"><div><img class="logo" src="/icon-180.png" alt="" width="112" height="112">
+<h1>狼人杀法官台</h1>
+<p class="lead">线下狼人杀的法官助手。按屏幕提示念词、点选座位，技能和胜负自动结算。</p>
+<div class="cta"><a class="btn main" id="dl" href="/langren.apk" download="狼人杀法官台.apk">下载安卓版</a><a class="btn" href="/play/">打开网页版</a></div>
+<p class="meta" id="ver">免费使用，安装后不需要联网</p></div>
+<div class="phones"><img src="/night.webp" width="585" height="1170" alt="夜间：上帝视角下的狼人行动界面，座位显示人物头像"><img src="/day.webp" width="585" height="1170" alt="白天：放逐投票界面，投过票的座位举起号码牌"></div></div>
+</header>
+<main class="wrap">
+<section><h2>主要功能</h2><dl>
+<div><dt>发身份</dt><dd>随机分配身份，玩家依次用手机查看。也可以使用实体纸牌，由法官登记身份。</dd></div>
+<div><dt>叫夜</dt><dd>按固定顺序提示台词和倒计时。有身份出局后，顺序保持不变，避免狼人推断出局的是谁。</dd></div>
+<div><dt>结算</dt><dd>自动处理守护、解药、毒药、换牌、殉情等技能的相互影响，并列出明细，供法官核对。</dd></div>
+<div><dt>警长与发言</dt><dd>记录上警、退水和警徽移交，自动安排发言顺序，并为每位玩家计时。</dd></div>
+<div><dt>投票公示</dt><dd>列出每位玩家的投票。公示页面不显示身份，可以给所有人看。</dd></div>
+<div><dt>二十九套板子</dt><dd>收录诸神黄昏、盗贼丘比特、黑夜传说、血魔狂舞、蚀时定序、奇迹商人、觉醒石像鬼、暗夜星辰等板子，共四十六种身份。也可以自选身份，支持 4 到 24 人。</dd></div>
+<div><dt>规则可以调整</dt><dd>女巫自救、守护与解药同时生效、猎人被毒能否开枪等规则，都可以按自己的习惯设置。</dd></div>
+<div><dt>语音与音乐</dt><dd>自动念出每个环节的台词，语速可以调整。夜间播放背景音乐，只念固定台词，不会透露技能结果。</dd></div>
+<div><dt>完整记录</dt><dd>每一轮投票的票型、每名玩家的出局原因都有记录，可以随时查看和复制。</dd></div>
+<div><dt>自动存档</dt><dd>中途退出后，重新打开就能继续上一局。</dd></div>
+</dl></section>
+<section class="free"><div><h2>自定义流程</h2>
+<p>遇到没有收录的身份，可以填写名称和阵营，自行添加。发身份、叫夜、计时和投票仍由系统完成。</p>
+<p>出局、技能效果和胜负由法官决定。点选座位即可标记出局，再点一次取消。</p>
+<p>标准流程中遇到特殊情况，也可以随时转为自定义流程。</p></div>
+<img src="/free.webp" width="585" height="1170" loading="lazy" alt="自定义流程：法官勾选今晚出局的座位"></section>
+<section><h2>安装</h2><div class="two">
+<div><h3>安卓手机</h3><ol><li>点「下载安卓版」，下载完成后打开安装包。</li><li>系统提示来源未知时，选择允许安装。</li><li>有新版本时，软件首页会提示，点「更新」即可。</li></ol></div>
+<div><h3>iPhone 和电脑</h3><ol><li>点「打开网页版」，无需安装，功能与安卓版相同。</li><li>在 iPhone 上，可以从 Safari 的分享菜单选择「添加到主屏幕」。</li><li>对局进度保存在当前浏览器，重新打开后可以继续。</li></ol></div></div></section>
+<footer>狼人杀法官台</footer>
+</main>
+<div class="wx" id="wx" role="dialog">微信里不能直接下载安装包。<br>请点右上角的菜单，选择「在浏览器打开」。</div>
+<script>
+fetch('/version.json').then(r=>r.ok?r.json():null).then(v=>{ if(v) document.getElementById('ver').textContent='版本 '+v.version+'，'+(v.size/1048576).toFixed(1)+' MB，免费使用，安装后不需要联网'; }).catch(()=>{});
+document.getElementById('dl').addEventListener('click',e=>{ if(/MicroMessenger|QQ\//i.test(navigator.userAgent)){ e.preventDefault(); document.getElementById('wx').classList.add('on'); } });
+document.getElementById('wx').addEventListener('click',e=>e.currentTarget.classList.remove('on'));
+</script>
+</body>
+</html>
